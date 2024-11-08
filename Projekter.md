@@ -1,0 +1,1 @@
+Her kan vi skrive nye idéer ind, som kan opdateres når der er tid. 
